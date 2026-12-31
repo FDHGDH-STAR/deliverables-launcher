@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "launcher": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/server.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "tools": {
+        "show_deliverables": {
+          "eager": true
+        },
+        "recent_deliverables": {
+          "eager": false
+        }
+      }
+    }
+  }
+}

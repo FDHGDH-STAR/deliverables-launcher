@@ -1,0 +1,11 @@
+{
+  "name": "deliverables-launcher",
+  "displayName": "Deliverables Launcher",
+  "version": "1.1.1",
+  "description": "Summarize task output files in an interactive inline card with one-click Open with Default App (WPS/Word/PDF/etc.), Reveal in Explorer, Side-Pane Preview, and Copy Path actions.",
+  "suggestedPrompts": [
+    "把刚才生成的 PPT 和文档汇总成产物卡片，方便我用默认软件打开",
+    "展示我最近几个任务生成的产物列表",
+    "把这个目录下的几个报告整理成产物清单卡片"
+  ]
+}
